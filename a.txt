@@ -1,2 +1,4 @@
 my name is prince 
 this my first git practice
+i am a good persion
+
